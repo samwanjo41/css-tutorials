@@ -1,0 +1,114 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.container {
+    background-color: #EAEDF0;
+    margin:0 auto;
+    width: 70%;
+    
+}
+
+.header{    
+    color: #fff;
+   
+    /* border: 1px solid black; */
+    overflow: hidden;
+    width: 100%;
+    /* margin: 0 auto; */
+    height: 150px;
+    background-color: aliceblue;
+    padding: 10px;
+    
+}
+
+.header-year{
+    font-size: 70px;
+    float: left;
+    color: darkblue;
+    padding: 20px;
+    text-align: center;   
+    margin-left: 20px;
+}
+.header-msg {
+    font-size: 70px;
+    color: red;
+    float: right; 
+    padding: 20px; 
+    overflow: hidden; 
+    text-align: center;
+    margin-right: 20px;
+}
+
+.hero{
+    width: 100%;
+    height: 400px;
+    background-color: #B2D6FF;    
+    overflow: hidden;
+    padding: 10px;
+    
+    
+}
+
+
+img {
+    float: left;
+    width: 35%;
+    height: 100%;
+    margin-right: 50px;
+}
+
+.hero-text { 
+   
+    height: 80%;
+    border: 1px solid black;
+    padding: 20px;
+    float: right;
+    width: 50%;   
+   
+}
+
+ p{
+    margin-bottom: 10px;
+    font-size: 32px;
+    overflow: hidden;
+    text-align: left;
+    
+}
+.hosts{
+    width: 100%;
+    height: 80px;
+    background-color: #ecbc69;
+    padding: 20px;
+    font-size: 12px;
+}
+
+.calendar-months {
+    overflow: hidden;
+    background-color: #3776bd; 
+    background-image: url("assets/25601.jpg");
+    padding: 20px;
+}
+
+.column{
+ float: left;
+  width: 22%;
+  margin: 20px 1.45%;
+  height: 250px;
+  background-color: white; 
+  border-radius: 10px;
+  box-shadow: 0 10px 30px rgba(0,0,0,.08);
+  border:1px solid rgba(0,0,0,.06);
+}
+
+.footer {
+    overflow: hidden;
+    background-color: #D6E9FE;    
+    height: 100px;
+    padding: 20px;
+}
+
+strong {
+    color: red;
+}

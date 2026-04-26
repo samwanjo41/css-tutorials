@@ -1,0 +1,497 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ecitizen</title>
+    <link rel="stylesheet" href="ecitizen.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/icon?family=Material+Icons+Outlined" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Lexend:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="header">
+
+        <div class="logo">
+            <img src="images/logo.png" alt="Ecitizen Logo">
+        </div>
+
+        <div class="links">
+            <ul>
+                <li><a href="#">Home</a></li>
+                <li><a href="#">National</a></li>
+                <li><a href="#">Counties</a></li>
+                <li><a href="#">Help & Support</a></li>
+            </ul>
+        </div>
+
+        <div class="header-icons">
+           <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="w-5 h-5" aria-hidden="true">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M21 21l-5.197-5.197m0 0A7.5 7.5 0 105.196 5.196a7.5 7.5 0 0010.607 10.607z"></path>
+          </svg>
+            <p><a href="#"> Log Out</a></p>
+        <div class="header-accessibility">
+            <svg class="h-6 w-6" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 25 25" aria-hidden="true">
+                <path fill="#3482FF" d="M22 12.5c0-5.52-4.48-10-10-10S2 6.98 2 12.5s4.48 10 10 10l10-10Z"></path>
+                <path stroke="#fff" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M9.5 2.5c-1.95 5.84-1.95 14.16 0 20m5.5-20c.97 2.92 1.46 6.96 1.46 10"></path>
+                <path stroke="#fff" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M2 15c2.92.97 6.96 1.96 10 1.96M2 9.498c5.84-1.95 14.16-1.446 20 .503"></path>
+                <path fill="#3482FF" stroke="#fff" stroke-linecap="round" stroke-linejoin="round" d="M17.5 24a6.5 6.5 0 1 0 0-13 6.5 6.5 0 0 0 0 13Z"></path>
+                <path fill="#EBEBEB" d="m14 21 3.28-8h1.465L22 21h-1.622l-1.801-4.549a8.052 8.052 0 0 1-.169-.434 28.145 28.145 0 0 0-.216-.64 47.34 47.34 0 0 1-.36-1.097l.3-.011a52.643 52.643 0 0 1-.372 1.109c-.072.205-.144.403-.216.593-.064.19-.125.362-.18.515L15.561 21H14Zm1.49-1.829.54-1.291h3.832l.576 1.291H15.49Z"></path>
+            </svg>
+            <svg class="h-6 w-6" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 22 23">
+                <rect width="22" height="22" y=".5" fill="#3482FF" rx="11"></rect>
+                <g fill="#fff" clip-path="url(#a)">
+                    <path d="M9.94 8.456 5.9 6.943a.662.662 0 0 0-.52.023.693.693 0 0 0-.352.395.719.719 0 0 0 .023.535.688.688 0 0 0 .383.362l3.25 1.218a.878.878 0 0 1 .417.329.919.919 0 0 1 .158.516v1.986c0 .27-.05.536-.148.786l-1.744 4.445a.718.718 0 0 0 .15.767.678.678 0 0 0 .485.201.666.666 0 0 0 .481-.213.702.702 0 0 0 .144-.23l1.57-3.999a.865.865 0 0 1 1.62 0l1.57 3.998c.069.17.2.306.365.377a.662.662 0 0 0 .517.003.69.69 0 0 0 .37-.372.72.72 0 0 0 .009-.532l-1.743-4.442a2.155 2.155 0 0 1-.149-.786v-1.99a.9.9 0 0 1 .575-.845l3.25-1.218a.688.688 0 0 0 .384-.362.72.72 0 0 0 .023-.535.693.693 0 0 0-.352-.395.662.662 0 0 0-.52-.024l-4.04 1.514a2.456 2.456 0 0 1-2.137 0Z"></path>
+                    <path d="M9.454 6.1c0 .298.08.59.233.844.153.253.372.458.631.59l.191.072c.322.12.675.12.997 0l.191-.072a1.57 1.57 0 0 0 .61-.558 1.632 1.632 0 0 0-.48-2.235 1.522 1.522 0 0 0-1.575-.039 1.576 1.576 0 0 0-.584.587 1.64 1.64 0 0 0-.214.81Z"></path>
+                </g>
+                <defs>
+                    <clipPath id="a">
+                    <path fill="#fff" d="M4 4.5h14v14H4z"></path>
+                    </clipPath>
+                </defs>
+            </svg>
+        </div>    
+           
+        </div>
+    </div>
+
+    <div class="hero-section">
+        <div class="profile-links">
+           <ul>
+               <li><a href="#" class="active">My Profile</a></li>
+               <li><a href="#" class="active">Account Management</a></li>
+               <li><a href="#">Notifications</a></li>
+               <li><a href="#">Recent Applications</a></li>
+           </ul>
+        </div>
+
+        <div class="profile">
+            <div class="initials">
+                <h2>SK</h2>
+                <hr>
+            </div>
+            
+       
+            <div class="profile-details">
+                <div class="name">
+                    <p>SAMUEL WANJOHI KIREGI</p>
+                    <button class="btn-name">Citizen</button>
+                </div>
+                <div class="id-number">
+                    <p>ID Number</p>
+                    <p>*****179</p>
+                </div>
+                <div class="email">
+                    <p>Email Address</p>
+                    <p>********op41@gmail.com</p>
+                </div>
+                <div class="phoneNumber">
+                    <p>Phone Number</p>
+                    <p>+2547******949</p>
+                </div>
+                <div class="gender">
+                    <p>Gender</p>
+                    <p>Male</p>
+                </div>
+            </div>           
+            <button class="btn-refresh">Refresh</button>
+        </div>
+
+         <div class="hero-txt">
+            <h1>Government of Kenya services simplified</h1>
+            <h1>All your government records unified</h1>
+        </div>
+
+        <div class="services">            
+            <div class="search-bar">                                       
+              <input type="search" placeholder="Type name of service, ministry, department, agency etc..." />
+            </div>
+
+            <div class="services-info">
+                <div class="service">
+                   <img src="images/ico-feat-service-5.png" alt="passport">
+                    <p>Apply for <br>a Passport</p>
+                </div>
+                <div class="service">
+                    <img src="images/ico-feat-service-7.png" alt="kra">
+                    <p>Apply for a <br>Driving License</p>
+                </div>
+                <div class="service">
+                    <img src="images/ico-feat-service-6.png" alt="kra">
+                    <p>KRA <br>Services</p>
+                </div>
+                <div class="service">
+                     <img src="images/ico-feat-service-4.png" alt="kra">
+                    <p>Apply for a <br>Birth Certificate</p>
+                </div>
+                <div class="service">
+                     <img src="images/ico-feat-service-1.png" alt="kra">
+                    <p>Apply for Certificate<br>of Good Conduct</p>
+                </div>
+                <div class="service">
+                     <img src="images/ico-feat-service-10.png" alt="kra">
+                    <p>Save for<br>Affordable Housing</p>
+                </div>
+                <div class="service">
+                     <img src="images/ico-feat-service-8.png" alt="kra">
+                    <p>Register a <br>Business</p>
+                </div>
+                <div class="service">
+                     <img src="images/ico-feat-service-11.png" alt="kra">
+                    <p>Apply for a <br>Marriage Certificate</p>
+                </div>
+            </div>
+           
+            
+        </div>
+   </div>
+    </div>
+    
+    <div class="content">
+        <div class="content-count">
+            <p>Over 22,000 Government services now available</p>
+            <p>from 100+ Ministries, Counties, Departments</p>
+             <p>and Agencies</p>
+        </div>
+        <div></div>
+    </div>
+
+    <div class="agencies">
+        <div class="agencies-title">
+            <h1>Agencies</h1>
+            <h2><a href="#">View all agencies</a></h2>
+        </div>
+        <div class="agency-cards">
+            <!-- NTSA -->
+            <div class="agency-card">
+                <div class="agency-card-header">
+                    <img src="images/agency-national-transport-and-safety-authority.png" alt="ntsa">
+                    <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="w-5 h-5 text-gray-300 group-hover:text-gray-400">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M13.5 6H5.25A2.25 2.25 0 003 8.25v10.5A2.25 2.25 0 005.25 21h10.5A2.25 2.25 0 0018 18.75V10.5m-10.5 6L21 3m0 0h-5.25M21 3v5.25"></path>
+                    </svg>
+                </div>
+                
+                <hr>
+                <h4>National Transport and Safety Authority (NTSA)</h4>
+                <p>Dedicated  platform for Application and Renewal of Driving<br>
+                Licence, Driving School Management and PSV related services</p>
+            </div>
+
+            <!-- BRS -->
+            <div class="agency-card">
+                <div class="agency-card-header">
+                    <img src="images/agency-business-registration-services.png" alt="ntsa">
+                    <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="w-5 h-5 text-gray-300 group-hover:text-gray-400">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M13.5 6H5.25A2.25 2.25 0 003 8.25v10.5A2.25 2.25 0 005.25 21h10.5A2.25 2.25 0 0018 18.75V10.5m-10.5 6L21 3m0 0h-5.25M21 3v5.25"></path>
+                    </svg>
+                </div>                
+                <hr>
+                <h4>Busines Registration Services</h4>
+                <p>Leverage BRS's digital platform for simplified and efficient business registration procedures.
+              </p>
+            </div>
+
+             <!-- BRS -->
+            <div class="agency-card">
+                <div class="agency-card-header">
+                    <img src="images/agency-business-registration-services.png" alt="ntsa">
+                    <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="w-5 h-5 text-gray-300 group-hover:text-gray-400">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M13.5 6H5.25A2.25 2.25 0 003 8.25v10.5A2.25 2.25 0 005.25 21h10.5A2.25 2.25 0 0018 18.75V10.5m-10.5 6L21 3m0 0h-5.25M21 3v5.25"></path>
+                    </svg>
+                </div>                
+                <hr>
+                <h4>Busines Registration Services</h4>
+                <p>Leverage BRS's digital platform for simplified and efficient business registration procedures.
+              </p>
+            </div>
+
+            <!-- DIS -->
+            <div class="agency-card">
+                <div class="agency-card-header">
+                    <img src="images/agency-national-transport-and-safety-authority.png" alt="ntsa">
+                    <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="w-5 h-5 text-gray-300 group-hover:text-gray-400">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M13.5 6H5.25A2.25 2.25 0 003 8.25v10.5A2.25 2.25 0 005.25 21h10.5A2.25 2.25 0 0018 18.75V10.5m-10.5 6L21 3m0 0h-5.25M21 3v5.25"></path>
+                    </svg>
+                </div>
+                
+                <hr>
+                <h4>Directorate of Immigration Services</h4>
+                <p>Kenya eTA is a semi-automated system that determines the eligibility of visitors to travel to Kenya. An eTA offers permission to travel and is authorised by the Government of the Republic of Kenya.
+              </p>
+            </div>
+
+            <!-- DIS -->
+            <div class="agency-card">
+                <div class="agency-card-header">
+                    <img src="images/agency-national-transport-and-safety-authority.png" alt="ntsa">
+                    <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="w-5 h-5 text-gray-300 group-hover:text-gray-400">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M13.5 6H5.25A2.25 2.25 0 003 8.25v10.5A2.25 2.25 0 005.25 21h10.5A2.25 2.25 0 0018 18.75V10.5m-10.5 6L21 3m0 0h-5.25M21 3v5.25"></path>
+                    </svg>
+                </div>
+                
+                <hr>
+                <h4>Directorate of Immigration Services</h4>
+                <p>Kenya eTA is a semi-automated system that determines the eligibility of visitors to travel to Kenya. An eTA offers permission to travel and is authorised by the Government of the Republic of Kenya.
+              </p>
+            </div>
+
+            <!-- DIS -->
+            <div class="agency-card">
+                <div class="agency-card-header">
+                    <img src="images/agency-national-transport-and-safety-authority.png" alt="ntsa">
+                    <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="w-5 h-5 text-gray-300 group-hover:text-gray-400">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M13.5 6H5.25A2.25 2.25 0 003 8.25v10.5A2.25 2.25 0 005.25 21h10.5A2.25 2.25 0 0018 18.75V10.5m-10.5 6L21 3m0 0h-5.25M21 3v5.25"></path>
+                    </svg>
+                </div>
+                
+                <hr>
+                <h4>Directorate of Immigration Services</h4>
+                <p>Kenya eTA is a semi-automated system that determines the eligibility of visitors to travel to Kenya. An eTA offers permission to travel and is authorised by the Government of the Republic of Kenya.
+              </p>
+            </div>
+
+            <!-- DIS -->
+            <div class="agency-card">
+                <div class="agency-card-header">
+                    <img src="images/agency-national-transport-and-safety-authority.png" alt="ntsa">
+                    <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="w-5 h-5 text-gray-300 group-hover:text-gray-400">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M13.5 6H5.25A2.25 2.25 0 003 8.25v10.5A2.25 2.25 0 005.25 21h10.5A2.25 2.25 0 0018 18.75V10.5m-10.5 6L21 3m0 0h-5.25M21 3v5.25"></path>
+                    </svg>
+                </div>
+                
+                <hr>
+                <h4>Directorate of Immigration Services</h4>
+                <p>Kenya eTA is a semi-automated system that determines the eligibility of visitors to travel to Kenya. An eTA offers permission to travel and is authorised by the Government of the Republic of Kenya.
+              </p>
+            </div>
+
+            <!-- DIS -->
+            <div class="agency-card">
+                <div class="agency-card-header">
+                    <img src="images/agency-national-transport-and-safety-authority.png" alt="ntsa">
+                    <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="w-5 h-5 text-gray-300 group-hover:text-gray-400">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M13.5 6H5.25A2.25 2.25 0 003 8.25v10.5A2.25 2.25 0 005.25 21h10.5A2.25 2.25 0 0018 18.75V10.5m-10.5 6L21 3m0 0h-5.25M21 3v5.25"></path>
+                    </svg>
+                </div>
+                
+                <hr>
+                <h4>Directorate of Immigration Services</h4>
+                <p>Kenya eTA is a semi-automated system that determines the eligibility of visitors to travel to Kenya. An eTA offers permission to travel and is authorised by the Government of the Republic of Kenya.
+              </p>
+            </div>
+
+            <!-- DIS -->
+            <div class="agency-card">
+                <div class="agency-card-header">
+                    <img src="images/agency-national-transport-and-safety-authority.png" alt="ntsa">
+                    <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="w-5 h-5 text-gray-300 group-hover:text-gray-400">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M13.5 6H5.25A2.25 2.25 0 003 8.25v10.5A2.25 2.25 0 005.25 21h10.5A2.25 2.25 0 0018 18.75V10.5m-10.5 6L21 3m0 0h-5.25M21 3v5.25"></path>
+                    </svg>
+                </div>
+                
+                <hr>
+                <h4>Directorate of Immigration Services</h4>
+                <p>Kenya eTA is a semi-automated system that determines the eligibility of visitors to travel to Kenya. An eTA offers permission to travel and is authorised by the Government of the Republic of Kenya.
+              </p>
+            </div>
+
+            <!-- DIS -->
+            <div class="agency-card">
+                <div class="agency-card-header">
+                    <img src="images/agency-national-transport-and-safety-authority.png" alt="ntsa">
+                    <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="w-5 h-5 text-gray-300 group-hover:text-gray-400">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M13.5 6H5.25A2.25 2.25 0 003 8.25v10.5A2.25 2.25 0 005.25 21h10.5A2.25 2.25 0 0018 18.75V10.5m-10.5 6L21 3m0 0h-5.25M21 3v5.25"></path>
+                    </svg>
+                </div>
+                
+                <hr>
+                <h4>Directorate of Immigration Services</h4>
+                <p>Kenya eTA is a semi-automated system that determines the eligibility of visitors to travel to Kenya. An eTA offers permission to travel and is authorised by the Government of the Republic of Kenya.
+              </p>
+            </div>
+
+            <!-- DIS -->
+            <div class="agency-card">
+                <div class="agency-card-header">
+                    <img src="images/agency-national-transport-and-safety-authority.png" alt="ntsa">
+                    <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="w-5 h-5 text-gray-300 group-hover:text-gray-400">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M13.5 6H5.25A2.25 2.25 0 003 8.25v10.5A2.25 2.25 0 005.25 21h10.5A2.25 2.25 0 0018 18.75V10.5m-10.5 6L21 3m0 0h-5.25M21 3v5.25"></path>
+                    </svg>
+                </div>
+                
+                <hr>
+                <h4>Directorate of Immigration Services</h4>
+                <p>Kenya eTA is a semi-automated system that determines the eligibility of visitors to travel to Kenya. An eTA offers permission to travel and is authorised by the Government of the Republic of Kenya.
+              </p>
+            </div>
+
+            <!-- DIS -->
+            <div class="agency-card">
+                <div class="agency-card-header">
+                    <img src="images/agency-national-transport-and-safety-authority.png" alt="ntsa">
+                    <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="w-5 h-5 text-gray-300 group-hover:text-gray-400">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M13.5 6H5.25A2.25 2.25 0 003 8.25v10.5A2.25 2.25 0 005.25 21h10.5A2.25 2.25 0 0018 18.75V10.5m-10.5 6L21 3m0 0h-5.25M21 3v5.25"></path>
+                    </svg>
+                </div>
+                
+                <hr>
+                <h4>Directorate of Immigration Services</h4>
+                <p>Kenya eTA is a semi-automated system that determines the eligibility of visitors to travel to Kenya. An eTA offers permission to travel and is authorised by the Government of the Republic of Kenya.
+              </p>
+            </div>
+
+            <!-- DIS -->
+            <div class="agency-card">
+                <div class="agency-card-header">
+                    <img src="images/agency-national-transport-and-safety-authority.png" alt="ntsa">
+                    <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="w-5 h-5 text-gray-300 group-hover:text-gray-400">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M13.5 6H5.25A2.25 2.25 0 003 8.25v10.5A2.25 2.25 0 005.25 21h10.5A2.25 2.25 0 0018 18.75V10.5m-10.5 6L21 3m0 0h-5.25M21 3v5.25"></path>
+                    </svg>
+                </div>
+                
+                <hr>
+                <h4>Directorate of Immigration Services</h4>
+                <p>Kenya eTA is a semi-automated system that determines the eligibility of visitors to travel to Kenya. An eTA offers permission to travel and is authorised by the Government of the Republic of Kenya.
+              </p>
+            </div>
+
+            <!-- DIS -->
+            <div class="agency-card">
+                <div class="agency-card-header">
+                    <img src="images/agency-national-transport-and-safety-authority.png" alt="ntsa">
+                    <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="w-5 h-5 text-gray-300 group-hover:text-gray-400">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M13.5 6H5.25A2.25 2.25 0 003 8.25v10.5A2.25 2.25 0 005.25 21h10.5A2.25 2.25 0 0018 18.75V10.5m-10.5 6L21 3m0 0h-5.25M21 3v5.25"></path>
+                    </svg>
+                </div>
+                
+                <hr>
+                <h4>Directorate of Immigration Services</h4>
+                <p>Kenya eTA is a semi-automated system that determines the eligibility of visitors to travel to Kenya. An eTA offers permission to travel and is authorised by the Government of the Republic of Kenya.
+              </p>
+            </div>
+
+            <!-- DIS -->
+            <div class="agency-card">
+                <div class="agency-card-header">
+                    <img src="images/agency-national-transport-and-safety-authority.png" alt="ntsa">
+                    <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="w-5 h-5 text-gray-300 group-hover:text-gray-400">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M13.5 6H5.25A2.25 2.25 0 003 8.25v10.5A2.25 2.25 0 005.25 21h10.5A2.25 2.25 0 0018 18.75V10.5m-10.5 6L21 3m0 0h-5.25M21 3v5.25"></path>
+                    </svg>
+                </div>
+                
+                <hr>
+                <h4>Directorate of Immigration Services</h4>
+                <p>Kenya eTA is a semi-automated system that determines the eligibility of visitors to travel to Kenya. An eTA offers permission to travel and is authorised by the Government of the Republic of Kenya.
+              </p>
+            </div>
+
+           
+
+            
+        </div>
+    </div>
+
+    <div class="counties">
+        <div class="county-header">
+            <h3>Counties</h3>
+        </div>
+        
+        <div class="county-cards">
+            <div class="county-card">
+                <img src="images/county-emblem-mombasa.png" alt="Mombasa County">
+                <p>001 - Mombasa County</p>
+            </div>
+
+            <div class="county-card">
+                <img src="images/county-emblem-meru.png" alt="Mombasa County">
+                <p>012 - Meru County</p>
+            </div>
+
+            <div class="county-card">
+                <img src="images/county-emblem-tharaka-nithi.png" alt="Mombasa County">
+                <p>001 - Tharaka-Nithi County</p>
+            </div>
+
+            <div class="county-card">
+                <img src="images/county-emblem-embu.png" alt="Mombasa County">
+                <p>001 - Embu County</p>
+            </div>
+
+            <div class="county-card">
+                <img src="images/county-emblem-kajiado.png" alt="Mombasa County">
+                <p>001 - Kajiado County</p>
+            </div>
+
+            <div class="county-card">
+                <img src="images/county-emblem-bomet.png" alt="Mombasa County">
+                <p>001 - Bomet County</p>
+            </div>
+
+             <div class="county-card">
+                <img src="images/county-emblem-kisumu-e1685409314140.png" class="kisumu" alt="Mombasa County">
+                <p>001 - Kisumu County</p>
+            </div>
+        </div>
+        
+    </div>
+
+    <div class="access-info">
+        <div class="access-info-header">
+            <h3>The single point of access for all government services</h3>
+            <p>Enjoy the convenience. Get information about government online<br>
+            services and make applications quickly and easily.</p>
+        </div>
+
+       <div class="access-info-cards">
+            <div class="access-info-card">
+                <img src="images/ico_cta_steps_3.svg" alt="">
+                <h3>One Log-in, all government services</h3>
+                <p>All you need is one account. Citizens and
+                residents can register with an ID number</p>
+            </div>
+
+             <div class="access-info-card">
+                <img src="images/ico_cta_steps_2.svg" alt="">
+                <h3>A single unified citizen's profile</h3>
+                <p>Your information as a citizen or resident from across government
+                will be accessible through your profile</p>
+            </div>
+
+             <div class="access-info-card">
+                <img src="images/ico_cta_steps_1.svg" alt="">
+                <h3>Convenient service access</h3>
+                <p>Search, apply and pay for services online,
+                receive progress notifications and access all your downloads in one place</p>
+            </div>
+       </div>
+    </div>
+
+    <div class="footer">
+        <div class="footer-details">
+            <div class="footer-logo">
+                <img src="images/eCitizen-logo-light.svg" alt="ecitizen">
+                <p>Giving Kenyans easy access to online government services.</p>
+            </div>
+            <div class="footer-links">
+                <ul>
+                    <li><a href="">Home</a></li>
+                    <li><a href="">National</a></li>
+                    <li><a href="">Counties</a></li>
+                    <li><a href="">Help & Support</a></li>
+                    <li><a href="">Terms & Conditions</a></li>
+                    <li><a href="">Privacy Policy</a></li>
+                </ul>
+            </div>
+        </div>
+        <hr>
+        <div class="copyright">
+            <p>© 2026 eCitizen. All rights reserved</p>
+        </div>
+    </div>
+   
+
+
+    
+</body>
+</html>
